@@ -6,8 +6,8 @@
 I have authored and published a few packages/software:
 
 - STON [JOSS paper](https://joss.theoj.org/papers/10.21105/joss.08144), [repo](https://romain-thomas-shef.github.io/STON)
-- SCUBA [SPIE paper](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11449/2560271/The-SCUBA-project---First-layer-of-quality-control/10.1117/12.2560271.full)
-- SPARTAN [A&C paper](linkinghub.elsevier.com/retrieve/pii/S2213133720300810)
 - dfitspy [JOSS paper](https://joss.theoj.org/papers/10.21105/joss.01249), [repo](https://romain-thomas-shef.github.io/dfitspy/build/html/index.html) 
+- SCUBA [SPIE paper](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11449/2560271/The-SCUBA-project---First-layer-of-quality-control/10.1117/12.2560271.full)
+- SPARTAN [A&C paper](https://www.sciencedirect.com/science/article/abs/pii/S2213133720300810?via%3Dihub)
 
 and a few others..

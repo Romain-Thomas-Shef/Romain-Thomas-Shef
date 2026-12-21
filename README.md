@@ -12,4 +12,4 @@ I have authored and published a few packages/software:
 
 and a few others..
 
-<p> You can also visit [askully.org](https://askully.org), co-created with Edwin Brown & [observaitory.org](https://observaitory.org/). </p>
+You can also visit [askully.org](https://askully.org), co-created with Edwin Brown & [observaitory.org](https://observaitory.org/).
